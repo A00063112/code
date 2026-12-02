@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Snow Trails Travel Agency</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #589acc;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #5bd9e7;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: darkblue;
+            text-decoration: none;
+            padding: 10px 20px;
+        }
+
+        main {
+            padding: 30px 15px;
+        }
+
+        .contact-form {
+            background-color: #f2faff; 
+            text-align: center;     
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .contact-form h2 {
+            text-align: center;
+            color: #589acc;
+        }
+
+        .contact-form p {
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: 2px solid #589acc;
+        }
+
+        @media (max-width: 600px) {
+            .contact-form {
+                padding: 20px;
+            }
+
+            nav a {
+                padding: 8px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Snow Trails Travel Agency</h1>
+        <p>Discover your next winter adventure!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="specialoffers.html">Special Offers</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section class="contact-form">
+
+            <h2>Contact Us Here</h2>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Enter your message"
+                        required>
+                    </textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </section>
+    </main>
+<script>
+    document.getElementById("contactForm").onsubmit = function() {
+
+        let email = document.getElementById("email").value;
+
+        let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            alert("Please enter a valid email address");
+            return false;
+        }
+    };
+</script>
+</body>
+</html>
